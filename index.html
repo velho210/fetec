@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FETEC 2025</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Montserrat+Alternates:wght@600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #eee;
+      background: #0d0d1a;
+      scroll-behavior: smooth;
+    }
+
+    /* HEADER */
+    header {
+      background: rgba(20, 20, 35, 0.8);
+      backdrop-filter: blur(10px);
+      padding: 1rem 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    header h1 {
+      color: #a855f7;
+      font-weight: 700;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #eee;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #38bdf8; }
+
+    /* HERO */
+    .hero {
+      height: 95vh;
+      background: linear-gradient(135deg, #3b82f6, #9333ea);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .hero h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      text-shadow: 0px 0px 20px rgba(255,255,255,0.3);
+    }
+    .hero p {
+      font-family: 'Montserrat Alternates', sans-serif;
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #f1f1f1;
+    }
+    .btn {
+      margin-top: 2rem;
+      background: linear-gradient(90deg,#9333ea,#3b82f6);
+      color: white;
+      padding: 0.9rem 2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+      box-shadow: 0 0 20px rgba(147,51,234,0.6);
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(59,130,246,0.8);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    h2 {
+      font-size: 2.3rem;
+      margin-bottom: 1.2rem;
+      color: #38bdf8;
+    }
+    p {
+      max-width: 900px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: #ddd;
+    }
+
+    /* CURSOS */
+    .grid {
+      margin-top: 3rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      padding: 2rem;
+      border-radius: 16px;
+      transition: 0.3s;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    .card i {
+      font-size: 2.5rem;
+      color: #a855f7;
+      margin-bottom: 1rem;
+    }
+    .card h3 { color: #fff; }
+
+    /* MAPA */
+    .mapa img {
+      margin-top: 2rem;
+      max-width: 95%;
+      border-radius: 16px;
+      box-shadow: 0 0 30px rgba(59,130,246,0.6);
+    }
+
+    /* FORM */
+    .form {
+      background: rgba(255,255,255,0.05);
+      padding: 3rem 2rem;
+      border-radius: 16px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    }
+    .form input, .form textarea {
+      width: 100%;
+      margin-bottom: 1rem;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      outline: none;
+    }
+    .form button {
+      width: 100%;
+      background: linear-gradient(90deg,#9333ea,#3b82f6);
+      color: white;
+      padding: 0.9rem;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 20px rgba(147,51,234,0.5);
+    }
+    .form button:hover {
+      box-shadow: 0 0 30px rgba(59,130,246,0.8);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+
+    @media(max-width:768px){
+      .hero h2 { font-size: 2rem; }
+      .mapa img { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>FETEC 2025</h1>
+    <nav>
+      <a href="#cursos">Cursos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#mapa">Mapa</a>
+      <a href="#inscricao">Inscrição</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Bem vindo, FETEC 2025</h2>
+    <p>A feira de ciência e tecnologia do CPDPM, onde inovação e criatividade se encontram.</p>
+    <a href="#cursos" class="btn">Explorar</a>
+  </section>
+
+  <!-- CURSOS -->
+  <section id="cursos">
+    <h2>Cursos e Atividades</h2>
+    <div class="grid">
+      <div class="card"><i class="fas fa-robot"></i><h3>Robótica</h3></div>
+      <div class="card"><i class="fas fa-flask"></i><h3>Química</h3></div>
+      <div class="card"><i class="fas fa-code"></i><h3>Programação</h3></div>
+      <div class="card"><i class="fas fa-dna"></i><h3>Biologia</h3></div>
+      <div class="card"><i class="fas fa-balance-scale"></i><h3>Justiça</h3></div>
+      <div class="card"><i class="fas fa-leaf"></i><h3>Sustentabilidade</h3></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <h2>Sobre a FETEC</h2>
+    <p>A FETEC é o maior evento científico e tecnológico do CPDPM, reunindo alunos, professores e visitantes para celebrar o conhecimento, a inovação e a integração entre ciência e sociedade.</p>
+  </section>
+
+  <!-- MAPA -->
+  <section id="mapa" class="mapa">
+    <h2>Mapa da FETEC 2025</h2>
+    <p>Confira o mapa oficial do evento:</p>
+    <img src="Captura de tela 2025-10-02 135529.png" alt="Mapa FETEC 2025">
+  </section>
+
+  <!-- FORM -->
+  <section id="inscricao">
+    <h2>Inscreva-se</h2>
+    <div class="form">
+      <form>
+        <input type="text" placeholder="Nome completo" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="4" placeholder="Mensagem (opcional)"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 FETEC - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
